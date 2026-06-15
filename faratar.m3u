@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="faratar" tvg-name="Faratar" tvg-logo="" group-title="Live TV",Faratar 1080p
+#EXTINF:-1 tvg-id="Faratar.ir" tvg-name="Faratar" tvg-logo="https://i.imgur.com/0Hh1Qek.png" group-title="IR",Faratar
 https://live-aburayhan1108.telewebion.ir/ek/faratar/live/1080p/index.m3u8
